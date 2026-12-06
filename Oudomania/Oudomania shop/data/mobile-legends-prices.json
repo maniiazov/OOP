@@ -1,0 +1,19 @@
+{
+  "title": "Mobile Legends: Bang Bang — примерные пакеты алмазов",
+  "note": "Демонстрационные цены для учебного конвертера. Не являются официальными ценами Moonton и могут отличаться по региону и магазину.",
+  "baseCurrency": "RUB",
+  "packages": [
+    { "diamonds": 11, "price": 20 },
+    { "diamonds": 56, "price": 99 },
+    { "diamonds": 112, "price": 199 },
+    { "diamonds": 223, "price": 399 },
+    { "diamonds": 570, "price": 999 },
+    { "diamonds": 1163, "price": 1990 }
+  ],
+  "currencies": [
+    { "code": "RUB", "name": "Российский рубль", "rate": 1 },
+    { "code": "KGS", "name": "Киргизский сом", "rate": 0.98 },
+    { "code": "USD", "name": "Доллар США", "rate": 0.011 },
+    { "code": "EUR", "name": "Евро", "rate": 0.010 }
+  ]
+}
